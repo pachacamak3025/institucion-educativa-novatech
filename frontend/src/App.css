@@ -1,0 +1,322 @@
+/* Menú de navegación */
+
+.encabezado {
+  background: #08244a;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 3px 10px #0002;
+}
+
+.navbar {
+  max-width: 1300px;
+  margin: auto;
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  font-size: 32px;
+  font-weight: bold;
+  color: white;
+}
+
+.logo span {
+  color: #38bdf8;
+}
+
+.menu {
+  display: flex;
+  list-style: none;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #38bdf8;
+}
+
+/* Página de inicio */
+
+.inicio {
+  background: linear-gradient(135deg, #08244a, #145b9e);
+  color: white;
+  padding: 90px 7%;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+  gap: 50px;
+  min-height: 550px;
+}
+
+.etiqueta {
+  color: #7dd3fc;
+  font-size: 14px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
+.inicio h1 {
+  font-size: clamp(32px, 4vw, 48px);
+  line-height: 1.2;
+  margin: 20px 0;
+}
+
+.inicio h2 {
+  font-size: 23px;
+  color: #7dd3fc;
+  margin-bottom: 20px;
+}
+
+.inicio p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.boton {
+  display: inline-block;
+  background: #38bdf8;
+  color: #08244a;
+  padding: 14px 25px;
+  border-radius: 8px;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.boton:hover {
+  background: white;
+  transform: translateY(-3px);
+}
+
+.inicio-imagen img {
+  width: 100%;
+  height: 360px;
+  object-fit: cover;
+  border-radius: 20px;
+  background: #dbeafe;
+}
+
+/* Secciones generales */
+
+.seccion {
+  padding: 75px 7%;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 36px;
+  color: #08244a;
+  margin-bottom: 12px;
+}
+
+.subtitulo {
+  text-align: center;
+  color: #64748b;
+  margin-bottom: 40px;
+}
+
+/* Misión, visión e historia */
+
+.contenedor-institucional {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+}
+
+.tarjeta {
+  background: white;
+  padding: 35px;
+  border-radius: 12px;
+  border-top: 5px solid #0284c7;
+  box-shadow: 0 5px 20px #00000012;
+}
+
+.tarjeta h3 {
+  color: #08244a;
+  font-size: 25px;
+  margin-bottom: 15px;
+}
+
+/* Oferta académica */
+
+.carreras {
+  background: #eaf2f9;
+}
+
+.contenedor-carreras {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+}
+
+.tarjeta-carrera {
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 5px 15px #00000015;
+  transition: 0.3s;
+}
+
+.tarjeta-carrera:hover {
+  transform: translateY(-8px);
+}
+
+.tarjeta-carrera img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  background: #cbd5e1;
+}
+
+.contenido-carrera {
+  padding: 22px;
+}
+
+.contenido-carrera h3 {
+  color: #08244a;
+  margin-bottom: 12px;
+  font-size: 21px;
+}
+
+/* Galería institucional */
+
+.contenedor-galeria {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+.foto {
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px #0002;
+}
+
+.foto img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  background: #cbd5e1;
+  transition: 0.4s;
+}
+
+.foto:hover img {
+  transform: scale(1.05);
+}
+
+.foto figcaption {
+  background: #08244a;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Contacto */
+
+.contacto {
+  background: #08244a;
+  color: white;
+  text-align: center;
+  padding: 65px 7%;
+}
+
+.contacto h2 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.contenedor-contacto {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  margin-top: 40px;
+}
+
+.contenedor-contacto div {
+  background: #ffffff12;
+  padding: 25px 15px;
+  border-radius: 10px;
+  overflow-wrap: anywhere;
+}
+
+.contenedor-contacto h3 {
+  color: #38bdf8;
+  margin-bottom: 10px;
+}
+
+/* Pie de página */
+
+.footer {
+  background: #04152e;
+  color: #cbd5e1;
+  text-align: center;
+  padding: 25px;
+  font-size: 14px;
+}
+
+/* Diseño adaptable para tablets */
+
+@media (max-width: 1024px) {
+  .contenedor-carreras,
+  .contenedor-galeria,
+  .contenedor-contacto {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .inicio {
+    gap: 25px;
+  }
+}
+
+/* Diseño adaptable para celulares */
+
+@media (max-width: 768px) {
+  html {
+    scroll-padding-top: 160px;
+  }
+
+  .navbar {
+    flex-direction: column;
+  }
+
+  .menu {
+    justify-content: center;
+    gap: 15px;
+    font-size: 14px;
+  }
+
+  .inicio {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 50px 6%;
+  }
+
+  .inicio-imagen img {
+    height: 250px;
+  }
+
+  .contenedor-institucional,
+  .contenedor-carreras,
+  .contenedor-galeria,
+  .contenedor-contacto {
+    grid-template-columns: 1fr;
+  }
+
+  .titulo {
+    font-size: 28px;
+  }
+
+  .seccion {
+    padding: 45px 6%;
+  }
+}
